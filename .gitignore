@@ -1,7 +1,5 @@
 # Proje veri dosyası (100MB sınırını aşıyor)
 CNN_Articels.csv
-# Test dosyası
-search.txt
 ### IntelliJ IDEA ###
 out/
 !**/src/main/**/out/
