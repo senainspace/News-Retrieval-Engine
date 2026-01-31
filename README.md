@@ -31,6 +31,7 @@ The system evaluates efficiency under various conditions to optimize data retrie
 | α = 80% | SSF / PAF | LP / DH | *Measured* | *Measured* | *Measured* |
 
 ## 📂 Resources & Setup
+Due to size limitations, the CNN news articles dataset is not included in this repository.
 * **Dataset:** CNN_Articles.csv (28.6K lines).
 * **Data Filtering:** Text cleaning is performed using `stop_words_en.txt` and `delimiters.txt` to remove noise and common words.
 * **Performance Testing:** A speed test is conducted using the `search.txt` file to search 1000 words sequentially and measure efficiency.
